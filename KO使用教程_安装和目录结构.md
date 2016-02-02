@@ -10,7 +10,7 @@ ko并没有单独实现模板引擎，缺省是依赖smarty，下载地址：[ht
 下面以 /usr/share/php/Smarty-3.1.21 为例
 
 ## 配置WEB服务器
-以nginx + php-fpm为例
+以nginx + php-fpm为例，将所有脚本请求，全部路由到统一入口entry.php
 
     server {
         listen       80;
